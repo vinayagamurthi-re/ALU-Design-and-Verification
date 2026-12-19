@@ -1,0 +1,304 @@
+$date
+	Fri Dec 11 12:13:43 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_alu $end
+$var wire 1 ! zero $end
+$var wire 8 " result [7:0] $end
+$var wire 1 # overflow $end
+$var wire 1 $ negative $end
+$var wire 1 % carry $end
+$var reg 8 & A [7:0] $end
+$var reg 8 ' B [7:0] $end
+$var reg 3 ( opcode [2:0] $end
+$var integer 32 ) errors [31:0] $end
+$var integer 32 * test_count [31:0] $end
+$scope module dut $end
+$var wire 8 + A [7:0] $end
+$var wire 8 , B [7:0] $end
+$var wire 3 - opcode [2:0] $end
+$var reg 9 . arith_result [8:0] $end
+$var reg 1 % carry $end
+$var reg 1 $ negative $end
+$var reg 1 # overflow $end
+$var reg 8 / result [7:0] $end
+$var reg 3 0 shift_amount [2:0] $end
+$var reg 1 1 sub_mode $end
+$var reg 1 ! zero $end
+$upscope $end
+$scope task check_alu $end
+$var reg 1 2 expected_carry $end
+$var reg 1 3 expected_negative $end
+$var reg 1 4 expected_overflow $end
+$var reg 8 5 expected_result [7:0] $end
+$var reg 1 6 expected_zero $end
+$var reg 8 7 test_A [7:0] $end
+$var reg 8 8 test_B [7:0] $end
+$var reg 3 9 test_opcode [2:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 9
+b11 8
+b101 7
+06
+b1000 5
+04
+03
+02
+01
+b11 0
+b1000 /
+b1000 .
+b0 -
+b11 ,
+b101 +
+b0 *
+b0 )
+b0 (
+b11 '
+b101 &
+0%
+0$
+0#
+b1000 "
+0!
+$end
+#1000
+1!
+1%
+b1 0
+b100000000 .
+b0 "
+b0 /
+b1 '
+b1 ,
+b11111111 &
+b11111111 +
+16
+12
+b0 5
+b1 8
+b11111111 7
+b1 *
+#2000
+1$
+1#
+b10000000 "
+b10000000 /
+b10000000 .
+0!
+0%
+b1111111 &
+b1111111 +
+14
+06
+13
+02
+b10000000 5
+b1111111 7
+b10 *
+#3000
+1%
+11
+b11 0
+b100000101 .
+0#
+0$
+b101 "
+b101 /
+b1 (
+b1 -
+b11 '
+b11 ,
+b1000 &
+b1000 +
+04
+03
+12
+b101 5
+b1 9
+b11 8
+b1000 7
+b11 *
+#4000
+1$
+b0 0
+b11111011 .
+0%
+b11111011 "
+b11111011 /
+b1000 '
+b1000 ,
+b11 &
+b11 +
+13
+02
+b11111011 5
+b1000 8
+b11 7
+b100 *
+#5000
+1#
+1%
+b1 0
+b101111111 .
+0$
+b1111111 "
+b1111111 /
+b1 '
+b1 ,
+b10000000 &
+b10000000 +
+14
+03
+12
+b1111111 5
+b1 8
+b10000000 7
+b101 *
+#6000
+1!
+01
+b111 0
+b11111111 .
+0#
+0%
+b0 "
+b0 /
+b10 (
+b10 -
+b1111 '
+b1111 ,
+b11110000 &
+b11110000 +
+04
+16
+02
+b0 5
+b10 9
+b1111 8
+b11110000 7
+b110 *
+#7000
+1$
+b10000001 "
+b10000001 /
+b1 0
+b10000001 .
+0!
+b11 (
+b11 -
+b1 '
+b1 ,
+b10000000 &
+b10000000 +
+06
+13
+b10000001 5
+b11 9
+b1 8
+b10000000 7
+b111 *
+#8000
+1!
+b10 0
+b101010100 .
+0$
+b0 "
+b0 /
+b100 (
+b100 -
+b10101010 '
+b10101010 ,
+b10101010 &
+b10101010 +
+16
+03
+b0 5
+b100 9
+b10101010 8
+b10101010 7
+b1000 *
+#9000
+1$
+b11111010 "
+b11111010 /
+b0 0
+b101 .
+0!
+b101 (
+b101 -
+b0 '
+b0 ,
+b101 &
+b101 +
+06
+13
+b11111010 5
+b101 9
+b0 8
+b101 7
+b1001 *
+#10000
+1%
+b1 0
+b10000010 .
+0$
+b10 "
+b10 /
+b110 (
+b110 -
+b1 '
+b1 ,
+b10000001 &
+b10000001 +
+03
+12
+b10 5
+b110 9
+b1 8
+b10000001 7
+b1010 *
+#11000
+b10000010 .
+1%
+b1000000 "
+b1000000 /
+b111 (
+b111 -
+b1000000 5
+b111 9
+b1011 *
+#12000
+1$
+b0 0
+b10100101 .
+0%
+b10100101 "
+b10100101 /
+b110 (
+b110 -
+b0 '
+b0 ,
+b10100101 &
+b10100101 +
+13
+02
+b10100101 5
+b110 9
+b0 8
+b10100101 7
+b1100 *
+#13000
+b1101 *

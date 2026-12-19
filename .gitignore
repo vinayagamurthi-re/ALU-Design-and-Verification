@@ -1,0 +1,20 @@
+# Verilator generated build directories
+**/obj_*/
+**/obj_dir/
+
+# Simulation executables
+*.vvp
+
+# Generated coverage databases
+coverage*.dat
+
+# Generated Verilator source
+verilated_std.sv
+
+# Ignore generated waveforms by default
+*.vcd
+
+# Keep selected waveform evidence
+!RTL_DESIGN/Results/alu_waveform.vcd
+!DESIGN_VERIFY/UVM_TESTBENCH/sim/alu_uvm_waveform.vcd
+DESIGN_VERIFY/UVM_TESTBENCH/sim/compile.log
